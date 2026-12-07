@@ -55,8 +55,6 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/bin/hw/android.hardware.security.keymint-service-spu-qti',
      'vendor/lib64/libqtikeymint.so', 'vendor/lib64/libspukeymint.so'): blob_fixup()
         .add_needed('android.hardware.security.rkp-V3-ndk.so'),
-    ('vendor/etc/seccomp_policy/wfdhdcphalservice.policy'): blob_fixup()
-        .add_line_if_missing('gettid: 1'),
     'vendor/etc/seccomp_policy/qwesd@2.0.policy': blob_fixup()
         .add_line_if_missing('gettid: 1')
         .add_line_if_missing('pipe2: 1'),
