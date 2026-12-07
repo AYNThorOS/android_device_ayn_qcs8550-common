@@ -37,7 +37,7 @@ case "$target" in
             chip_family_id=-1
         fi
 
-        echo "adsprpc : chip_family_id : $chip_faily_id" > /dev/kmsg
+        echo "adsprpc : chip_family_id : $chip_family_id" > /dev/kmsg
 
         case "$chip_family_id" in
             "0x7f")
