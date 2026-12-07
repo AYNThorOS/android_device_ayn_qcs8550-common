@@ -114,6 +114,7 @@ hynitron.ko
 synaptics_dsx.ko
 moorechip-joystick.ko
 leds-htr3212.ko
+ledtrig-pattern.ko
 leds-sn3112.ko
 sysmon_subsystem_stats.ko
 sys_pm_vx.ko
