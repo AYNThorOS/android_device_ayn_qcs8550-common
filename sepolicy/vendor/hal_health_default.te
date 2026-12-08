@@ -1,0 +1,2 @@
+# The QTI health HAL reads ro.vendor.qti.soc_name.
+get_prop(hal_health_default, vendor_soc_name_prop)
