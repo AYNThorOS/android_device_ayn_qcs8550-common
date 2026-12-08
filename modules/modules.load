@@ -113,6 +113,7 @@ focaltech_fts.ko
 hynitron.ko
 synaptics_dsx.ko
 moorechip-joystick.ko
+thor-gamepad.ko
 leds-htr3212.ko
 ledtrig-pattern.ko
 leds-sn3112.ko
