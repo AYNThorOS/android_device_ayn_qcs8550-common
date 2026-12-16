@@ -797,9 +797,9 @@ vendor/firmware/vpu30_4v.mbn
 
 # WiFi
 vendor/bin/cnss-daemon
-# Pinned to Thor.20260112.215904: the newer copy turns on 802.11d, which leaves the
-# country at 00 without a SIM and blocks every 5 GHz channel for the hotspot
-vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini|deb497745a966fc96494936f785d4513c0ecbb66
+# 802.11d is on: the firmware alone rescans only hourly, so the framework also sets the country from
+# scan results (AynWifiResCommon), else the hotspot can sit at 00 with every 5 GHz channel NO_IR
+vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini|dc45f86250b34ed7020938e666e8e4d67057e5db
 vendor/etc/wifi/icm.conf
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/vendor_cmd.xml
