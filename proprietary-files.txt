@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise, are
-## from Thor.20260112.215904
+## from Thor.20261211.192957
 
 # ACDBs
 vendor/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd
@@ -797,7 +797,9 @@ vendor/firmware/vpu30_4v.mbn
 
 # WiFi
 vendor/bin/cnss-daemon
-vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini
+# Pinned to Thor.20260112.215904: the newer copy turns on 802.11d, which leaves the
+# country at 00 without a SIM and blocks every 5 GHz channel for the hotspot
+vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini|deb497745a966fc96494936f785d4513c0ecbb66
 vendor/etc/wifi/icm.conf
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/vendor_cmd.xml
