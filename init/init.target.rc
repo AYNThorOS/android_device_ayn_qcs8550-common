@@ -159,3 +159,17 @@ service vendor.audio-hal /vendor/bin/hw/android.hardware.audio.service
     ioprio rt 4
     task_profiles ProcessCapacityHigh HighPerformance
     onrestart restart audioserver
+
+# CDSP daemon, only while the NPU is on. The handheld HAL starts and stops
+# the CDSP (Thor Center > Power > NPU) and sets vendor.handheld.npu.
+service vendor.cdsprpcd /vendor/bin/cdsprpcd
+    class main
+    user system
+    group system
+    disabled
+
+on property:vendor.handheld.npu=1
+    start vendor.cdsprpcd
+
+on property:vendor.handheld.npu=0
+    stop vendor.cdsprpcd
